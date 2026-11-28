@@ -1,0 +1,16 @@
+# Start with: docker compose up
+# No .env file and no secret keys are needed. Then open http://localhost:3000
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      AI_API_KEY: ${AI_API_KEY:-}
+    volumes:
+      - sabki-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  sabki-data:

@@ -1,0 +1,15 @@
+{
+  "name": "sabki-awaaz",
+  "version": "0.1.0",
+  "description": "Voice-first civic accountability prototype for India",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "leaflet": "^1.9.4"
+  }
+}

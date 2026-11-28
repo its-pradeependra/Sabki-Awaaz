@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1F3A8A">
+  <title>सबकी आवाज़ | Sabki Awaaz</title>
+  <meta name="description" content="Speak a public problem in your own language. Every voice on the same problem joins together until your representative answers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@500;700;800&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <a class="brand" href="#/bolo" aria-label="Sabki Awaaz">
+        <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+          <circle cx="20" cy="20" r="5" fill="currentColor"/>
+          <circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".6"/>
+          <circle cx="20" cy="20" r="17.5" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".28"/>
+        </svg>
+        <span id="brandName">सबकी आवाज़</span>
+      </a>
+      <label class="lang">
+        <span class="sr" id="langLabel">भाषा</span>
+        <select id="lang" aria-labelledby="langLabel">
+          <option value="hi-IN">हिंदी</option>
+          <option value="en-IN">English</option>
+          <option value="mr-IN">मराठी</option>
+          <option value="ta-IN">தமிழ்</option>
+          <option value="bn-IN">বাংলা</option>
+        </select>
+      </label>
+    </header>
+
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <main id="main" tabindex="-1"></main>
+  </div>
+
+  <div class="sheet" id="sheet" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
